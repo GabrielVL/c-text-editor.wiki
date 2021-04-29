@@ -12,3 +12,5 @@ D) Algoritmos desarrollados
 [Repositorio del server](https://github.com/GabrielVL/c-text-editor-server)
 
 [Jira](https://navamau.atlassian.net/jira/software/projects/DC/boards/1/backlog)
+
+[PDF](https://github.com/GabrielVL/c-text-editor/blob/master/Documentación%20C!.pdf)
