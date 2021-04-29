@@ -8,6 +8,7 @@ C) Estructuras de datos
 
 D) Algoritmos desarrollados
 
-Server: https://github.com/GabrielVL/c-text-editor-server
 
-Jira: https://navamau.atlassian.net/jira/software/projects/DC/boards/1/backlog
+[Repositorio del server](https://github.com/GabrielVL/c-text-editor-server)
+
+[Jira](https://navamau.atlassian.net/jira/software/projects/DC/boards/1/backlog)
