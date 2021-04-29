@@ -1,5 +1,3 @@
-D) Algoritmos desarrollados
-
 Garbage Collector:
 
 En este caso, el algoritmo dedicado al garbage collector, ha sido basado en el proceso de manejo de memoria y las clases implementadas dentro del proyecto para cumplir con este objetivo. En este caso la clase que compone las variables, tiene un espacio específico para denotar cuántas veces dicha variable ha sido referenciada en memoria, para que cuando el garbage collector realice un parseo de las variables que se van agregando en memoria debido a un scope o simplemente a la secuencia del programa, el Garbage collector pueda liberar los espacios en los que se encuentran las variables que tienen un nùmero de referencias igual a cero.
