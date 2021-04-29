@@ -7,4 +7,4 @@ La interfaz del cliente fue creada con QT. Se divide en 4 partes:
 * Bajo estos dos cuadros se encuentra el botón Run, que compila el código que está en el editor de texto.
 * En el último cuadro se muestra una región con dos pestañas: El standard output, que muestra las llamadas en print que se hayan ingresado al editor después de compilarlo, y el application log, donde muestra todos los errores de sintáxis que hayan en el editor de texto.
 
-La interfaz fue realizada con ayuda de QT creator, ya que tiene una interfaz ne donde se pueden arrastrar los diferentes elementos de la interfaz en una ventana para crear el IDE de manera más eficaz.
+La interfaz fue realizada con ayuda de QT creator, ya que tiene una interfaz en donde se pueden arrastrar los diferentes elementos de la interfaz en una ventana para crear el IDE de manera más eficaz.
