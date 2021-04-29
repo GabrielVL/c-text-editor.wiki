@@ -8,4 +8,6 @@
 
 # Diagrama de criticalidad y secuencia
 
+(Se recomienda abrir en una pestaña separada y hacer zoom)
+
 ![Criticalidad y Secuencia](https://user-images.githubusercontent.com/42729171/116492825-806bbf00-a85a-11eb-9887-d4ed4a4f0796.png)
