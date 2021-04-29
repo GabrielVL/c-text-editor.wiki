@@ -1,0 +1,1 @@
+![El objetivo del proyecto es crear un IDE para el pseudo lenguaje C!  Este contiene las siguientes secciones Editor de texto Región del IDE donde se ingresa el código  Se ejecuta al presionar el botón Run  El usuario ](https://user-images.githubusercontent.com/50973343/116510464-34347500-a882-11eb-8121-f78b32cb92b3.png)
